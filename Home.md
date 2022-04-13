@@ -1,1 +1,1 @@
-Welcome to the crawdad wiki!
+ - [Performance-Comparison](https://github.com/daac-tools/crawdad/wiki/Performance-Comparison)
