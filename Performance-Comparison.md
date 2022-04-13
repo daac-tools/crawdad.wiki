@@ -6,9 +6,9 @@ This wiki shows the experimental results in time- and memory-efficiency of crawd
 
 We use 675K Japanese words from [UniDic](https://ccd.ninjal.ac.jp/unidic/) as a set of keys.
 
-To measure timing of exact match, we randomly sample 1K queries from the UniDic words.
+To measure running times of exact match, we randomly sample 1K queries from the UniDic words.
 
-To measure timing of multiple pattern match, we use lines from [I Am a Cat (by Soseki Natsume)](https://www.aozora.gr.jp/cards/000148/card789.html) available at Aozora Bunko as search texts.
+To measure running times of multiple pattern match, we use lines from [I Am a Cat (by Soseki Natsume)](https://www.aozora.gr.jp/cards/000148/card789.html) available at Aozora Bunko as search texts.
 
 ## Implementations
 
