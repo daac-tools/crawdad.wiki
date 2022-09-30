@@ -37,7 +37,7 @@ We measure elapsed times for the two types of queries:
 We evaluate six datasets of keywords (as shown below) and perform the exact match for 1K randomly sampled keys.
 We use lines from [I Am a Cat (by Soseki Natsume)](https://www.aozora.gr.jp/cards/000148/card789.html) available at Aozora Bunko as search texts to perform the enumeration query.
 
-The benchmark code can be found [here](https://github.com/daac-tools/crawdad/tree/main/bench).
+The benchmark code can be found [here](https://github.com/legalforce-research/stringmatch-bench).
 
 ## Datasets of words
 
